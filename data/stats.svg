@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="100">
+  <text x="0" y="50" font-size="40" font-family="monospace" fill="#888">
+    278
+    <animate attributeName="opacity" from="0" to="1" dur="1s" fill="freeze"/>
+  </text>
+  <text x="0" y="80" font-size="14" font-family="monospace" fill="#888">contributions cette année
+
+    <animate attributeName="opacity" from="0" to="1" dur="1s" fill="freeze"/>
+  </text>
+</svg>

@@ -1,0 +1,1 @@
+<img src="./data/stats.svg" width="400" alt="Contributions">
