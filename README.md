@@ -1,3 +1,8 @@
-<img src="./data/banner.svg" width="100%" alt="Projects">
+<img src="./data/bio.svg" width="100%" alt="Bio">
 
-<img src="./data/dot.svg" width="10" alt=""> &nbsp;<b><a href="https://github.com/louisdumon/urlshortener-infra">urlshortener-infra</a></b> &nbsp;Terraform · Docker · GitHub Actions · Caddy · PostgreSQL
+Étudiant à 42 Marseille : Python, algorithmie de graphes, threads, et LLM (RAG, constrained decoding, sandboxing).<br>
+Je m'intéresse aux systèmes distribués, et je déploie mes propres projets pour apprendre l'infra.
+
+<img src="./data/stack.svg" width="100%" alt="Stack">
+
+<img src="https://skillicons.dev/icons?i=terraform,docker,kubernetes,githubactions,python,postgres,linux" width="294" alt="Stack">
