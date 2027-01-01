@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="952" height="32" viewBox="0 0 952 32">
-<style>.k{stroke:#fff}.t{fill:#fff}@media (prefers-color-scheme:light){.k{stroke:#000}.t{fill:#000}}</style>
-<circle cx="4" cy="16" r="3.5" fill="#3fb950"/>
+<style>.k{stroke:#fff}.t{fill:#fff}@media (prefers-color-scheme:light){.k{stroke:#000}.t{fill:#000}}.up{animation:up 2s ease-in-out infinite}@keyframes up{50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.up{animation:none}}</style>
+<circle class="up" cx="4" cy="16" r="3.5" fill="#3fb950"/>
 <text class="t" x="14" y="22" font-size="18" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">bio</text>
 <path class="k" d="M59 16H951" stroke-opacity=".16"/>
 </svg>
