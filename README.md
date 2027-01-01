@@ -5,4 +5,4 @@ Je m'intéresse aux systèmes distribués, et je déploie mes propres projets po
 
 <img src="./data/stack.svg" width="100%" alt="Stack">
 
-<img src="https://skillicons.dev/icons?i=terraform,docker,kubernetes,githubactions,python,postgres,linux" width="294" alt="Stack">
+<img src="https://skillicons.dev/icons?i=terraform,docker,kubernetes,githubactions,python,postgres,linux,grafana,prometheus" width="380" alt="Stack">
